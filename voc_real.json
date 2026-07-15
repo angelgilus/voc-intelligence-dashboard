@@ -1,0 +1,912 @@
+[
+  {
+    "TICKET_ID": "141822167",
+    "COUNTRY": "BR",
+    "DATE": "2026-05-01",
+    "WEEK": "2026-04-27",
+    "TIER": "Tier 1",
+    "LEVEL_1": "Flight Status",
+    "LEVEL_2": "Flight delayed",
+    "USER_TONE": "Molesto o frustrado",
+    "INTENT": "Consultar estado y demora del vuelo",
+    "SUMMARY": "Vuelo con más de 2 horas de retraso; pasajero solicita reacomodación o reembolso.",
+    "RESOLUTION_STATUS": "No Solucionado - Cliente insatisfecho",
+    "FULL_CONVERSATION": "<CONV>AI_AGENT: Olá, você está no chat de atendimento da SkyReach Airlines. ✈️ Em breve, um agente atenderá você.\\nAgent: 👋🏼 Olá, Camila. Sou o Rafael, da equipe de atendimento. Como posso te ajudar hoje?\\nClient: Olá Rafael! Meu voo SK  442 está com mais de 2 horas de atraso.\\nClient: Tenho conexão em Bogotá e vou perder o próximo voo. Preciso que me reacomodem ou reembolsem.\\nAgent: Camila, identifiquei o atraso na malha aérea. Já estou verificando as próximas opções de conexão para você.\\nClient: Rafael, não posso esperar mais, já são quase 2 horas.\\nAgent: Entendo sua preocupação. Consegui uma opção de reacomodação no voo das 21:40. Posso confirmar?\\nClient: Esse horário me faz perder a reunião. Não tem nada antes?\\nAgent: No momento é a próxima disponibilidade com assento livre. Quer que eu segure essa reserva?\\nClient: O voo já saiu sem uma solução real para mim?</CONV>",
+    "CONVERSATION_PARSED": [
+      {
+        "who": "AI_AGENT",
+        "text": "Olá, você está no chat de atendimento da SkyReach Airlines. ✈️ Em breve, um agente atenderá você."
+      },
+      {
+        "who": "Agent",
+        "text": "👋🏼 Olá, Camila. Sou o Rafael, da equipe de atendimento. Como posso te ajudar hoje?"
+      },
+      {
+        "who": "Client",
+        "text": "Olá Rafael! Meu voo SK  442 está com mais de 2 horas de atraso."
+      },
+      {
+        "who": "Client",
+        "text": "Tenho conexão em Bogotá e vou perder o próximo voo. Preciso que me reacomodem ou reembolsem."
+      },
+      {
+        "who": "Agent",
+        "text": "Camila, identifiquei o atraso na malha aérea. Já estou verificando as próximas opções de conexão para você."
+      },
+      {
+        "who": "Client",
+        "text": "Rafael, não posso esperar mais, já são quase 2 horas."
+      },
+      {
+        "who": "Agent",
+        "text": "Entendo sua preocupação. Consegui uma opção de reacomodação no voo das 21:40. Posso confirmar?"
+      },
+      {
+        "who": "Client",
+        "text": "Esse horário me faz perder a reunião. Não tem nada antes?"
+      },
+      {
+        "who": "Agent",
+        "text": "No momento é a próxima disponibilidade com assento livre. Quer que eu segure essa reserva?"
+      },
+      {
+        "who": "Client",
+        "text": "O voo já saiu sem uma solução real para mim?"
+      }
+    ],
+    "_idx": 0
+  },
+  {
+    "TICKET_ID": "141790022",
+    "COUNTRY": "PE",
+    "DATE": "2026-05-01",
+    "WEEK": "2026-04-27",
+    "TIER": "Tier 3",
+    "LEVEL_1": "SkyClub Membership",
+    "LEVEL_2": "Doubts with the membership charge",
+    "USER_TONE": "Agradecido o satisfecho",
+    "INTENT": "Aclarar cobro de membresía SkyClub",
+    "SUMMARY": "Pasajero con duda sobre renovación de membresía SkyClub; se aclara y confirma satisfecho.",
+    "RESOLUTION_STATUS": "Solucionado - Confirmado por el cliente",
+    "FULL_CONVERSATION": "<CONV>AI_AGENT: Hola, estás en el chat de SkyReach Airlines. ✈️ En breve un agente te atenderá.\\nAgent: 👋🏼 Hola, Diego. Soy Valeria, del equipo de atención. ¿En qué puedo ayudarte?\\nClient: Hola Valeria! Vi un cobro de SkyClub que no reconocía del todo.\\nAgent: Con gusto lo reviso, Diego. Ese cargo corresponde a la renovación anual de tu membresía SkyClub Gold, hecha el 3 de mayo.\\nClient: Ah, cierto, la tenía en renovación automática. ¿Incluye acceso a salas VIP?\\nAgent: Exacto. Incluye acceso a salas SkyClub, 2 maletas documentadas y cambios sin penalidad.\\nClient: Perfecto, muchas gracias por aclararlo, todo bien entonces 🙌\\nAgent: ¡A ti, Diego! Que tengas excelente vuelo. ✈️</CONV>",
+    "CONVERSATION_PARSED": [
+      {
+        "who": "AI_AGENT",
+        "text": "Hola, estás en el chat de SkyReach Airlines. ✈️ En breve un agente te atenderá."
+      },
+      {
+        "who": "Agent",
+        "text": "👋🏼 Hola, Diego. Soy Valeria, del equipo de atención. ¿En qué puedo ayudarte?"
+      },
+      {
+        "who": "Client",
+        "text": "Hola Valeria! Vi un cobro de SkyClub que no reconocía del todo."
+      },
+      {
+        "who": "Agent",
+        "text": "Con gusto lo reviso, Diego. Ese cargo corresponde a la renovación anual de tu membresía SkyClub Gold, hecha el 3 de mayo."
+      },
+      {
+        "who": "Client",
+        "text": "Ah, cierto, la tenía en renovación automática. ¿Incluye acceso a salas VIP?"
+      },
+      {
+        "who": "Agent",
+        "text": "Exacto. Incluye acceso a salas SkyClub, 2 maletas documentadas y cambios sin penalidad."
+      },
+      {
+        "who": "Client",
+        "text": "Perfecto, muchas gracias por aclararlo, todo bien entonces 🙌"
+      },
+      {
+        "who": "Agent",
+        "text": "¡A ti, Diego! Que tengas excelente vuelo. ✈️"
+      }
+    ],
+    "_idx": 1
+  },
+  {
+    "TICKET_ID": "141655310",
+    "COUNTRY": "AR",
+    "DATE": "2026-05-02",
+    "WEEK": "2026-04-27",
+    "TIER": "Sin Tier / Otros",
+    "LEVEL_1": "Disagree with charge",
+    "LEVEL_2": "Refunds",
+    "USER_TONE": "Molesto o frustrado",
+    "INTENT": "Solicitar reembolso por cargo en disputa",
+    "SUMMARY": "Pasajero en desacuerdo con cargo de equipaje extra; se escala a área de reembolsos.",
+    "RESOLUTION_STATUS": "Pendiente de acción externa",
+    "FULL_CONVERSATION": "<CONV>AI_AGENT: Hola, estás en el chat de SkyReach Airlines. ✈️ En breve un agente te atenderá.\\nAgent: 👋🏼 Hola, Martín. Soy Lucía, del equipo de atención. ¿Cómo puedo ayudarte?\\nClient: Me cobraron equipaje extra que nunca despaché. Quiero el reembolso.\\nAgent: Lamento el inconveniente, Martín. Veo un cargo de equipaje adicional en tu reserva SK-7781. ¿Documentaste solo el equipaje de mano?\\nClient: Exacto, solo llevé equipaje de mano. No entiendo el cargo.\\nAgent: Entiendo. Voy a generar una solicitud de reembolso al área correspondiente. El plazo es de 5 a 7 días hábiles.\\nClient: ¿Otra vez esperar una semana? Esto ya me pasó el mes pasado.\\nAgent: Comprendo tu molestia. Dejo la solicitud priorizada con folio RF-20455 y te llegará confirmación por correo.\\nClient: Bueno, quedo atento. Espero que esta vez sí se resuelva.</CONV>",
+    "CONVERSATION_PARSED": [
+      {
+        "who": "AI_AGENT",
+        "text": "Hola, estás en el chat de SkyReach Airlines. ✈️ En breve un agente te atenderá."
+      },
+      {
+        "who": "Agent",
+        "text": "👋🏼 Hola, Martín. Soy Lucía, del equipo de atención. ¿Cómo puedo ayudarte?"
+      },
+      {
+        "who": "Client",
+        "text": "Me cobraron equipaje extra que nunca despaché. Quiero el reembolso."
+      },
+      {
+        "who": "Agent",
+        "text": "Lamento el inconveniente, Martín. Veo un cargo de equipaje adicional en tu reserva SK-7781. ¿Documentaste solo el equipaje de mano?"
+      },
+      {
+        "who": "Client",
+        "text": "Exacto, solo llevé equipaje de mano. No entiendo el cargo."
+      },
+      {
+        "who": "Agent",
+        "text": "Entiendo. Voy a generar una solicitud de reembolso al área correspondiente. El plazo es de 5 a 7 días hábiles."
+      },
+      {
+        "who": "Client",
+        "text": "¿Otra vez esperar una semana? Esto ya me pasó el mes pasado."
+      },
+      {
+        "who": "Agent",
+        "text": "Comprendo tu molestia. Dejo la solicitud priorizada con folio RF-20455 y te llegará confirmación por correo."
+      },
+      {
+        "who": "Client",
+        "text": "Bueno, quedo atento. Espero que esta vez sí se resuelva."
+      }
+    ],
+    "_idx": 2
+  },
+  {
+    "TICKET_ID": "141600788",
+    "COUNTRY": "AR",
+    "DATE": "2026-05-02",
+    "WEEK": "2026-04-27",
+    "TIER": "New Users - Tier 2",
+    "LEVEL_1": "Adjustments of the booking",
+    "LEVEL_2": "Seat modification",
+    "USER_TONE": "Agradecido o satisfecho",
+    "INTENT": "Cambiar asignación de asiento",
+    "SUMMARY": "Pasajero solicita cambio de asiento para viajar junto a su familia; se ofrece opción.",
+    "RESOLUTION_STATUS": "Solución Ofrecida - Sin confirmación",
+    "FULL_CONVERSATION": "<CONV>AI_AGENT: Hola, estás en el chat de SkyReach Airlines. ✈️ En breve un agente te atenderá.\\nAgent: 👋🏼 Hola, Sofía. Soy Tomás, del equipo de atención. ¿En qué te ayudo?\\nClient: Hola Tomás! Compré 3 asientos pero quedaron separados. Viajo con mis hijos.\\nAgent: Con gusto lo reviso, Sofía. Veo tu reserva SK-3312 en el vuelo a Lima. Déjame buscar 3 asientos juntos.\\nClient: Sí por favor, son menores y no pueden ir solos.\\nAgent: Encontré la fila 22 completa (A, B y C) disponible sin costo adicional. ¿Te la asigno?\\nClient: ¡Sería genial! Muchas gracias Tomás 🙏\\nAgent: Listo, quedan pre-asignados. Al confirmar el check-in se aplican automáticamente. ✈️</CONV>",
+    "CONVERSATION_PARSED": [
+      {
+        "who": "AI_AGENT",
+        "text": "Hola, estás en el chat de SkyReach Airlines. ✈️ En breve un agente te atenderá."
+      },
+      {
+        "who": "Agent",
+        "text": "👋🏼 Hola, Sofía. Soy Tomás, del equipo de atención. ¿En qué te ayudo?"
+      },
+      {
+        "who": "Client",
+        "text": "Hola Tomás! Compré 3 asientos pero quedaron separados. Viajo con mis hijos."
+      },
+      {
+        "who": "Agent",
+        "text": "Con gusto lo reviso, Sofía. Veo tu reserva SK-3312 en el vuelo a Lima. Déjame buscar 3 asientos juntos."
+      },
+      {
+        "who": "Client",
+        "text": "Sí por favor, son menores y no pueden ir solos."
+      },
+      {
+        "who": "Agent",
+        "text": "Encontré la fila 22 completa (A, B y C) disponible sin costo adicional. ¿Te la asigno?"
+      },
+      {
+        "who": "Client",
+        "text": "¡Sería genial! Muchas gracias Tomás 🙏"
+      },
+      {
+        "who": "Agent",
+        "text": "Listo, quedan pre-asignados. Al confirmar el check-in se aplican automáticamente. ✈️"
+      }
+    ],
+    "_idx": 3
+  },
+  {
+    "TICKET_ID": "141588420",
+    "COUNTRY": "CO",
+    "DATE": "2026-05-03",
+    "WEEK": "2026-04-27",
+    "TIER": "Tier 2",
+    "LEVEL_1": "Flight Status",
+    "LEVEL_2": "Flight delayed",
+    "USER_TONE": "Molesto o frustrado",
+    "INTENT": "Reclamar por demora y compensación",
+    "SUMMARY": "Vuelo demorado por clima; pasajero solicita compensación, se escala a área de reclamos.",
+    "RESOLUTION_STATUS": "Pendiente de acción externa",
+    "FULL_CONVERSATION": "<CONV>AI_AGENT: Hola, estás en el chat de SkyReach Airlines. ✈️ En breve un agente te atenderá.\\nAgent: 👋🏼 Hola, Andrés. Soy Daniela, del equipo de atención. ¿Cómo puedo ayudarte?\\nClient: Mi vuelo Bogotá-Medellín lleva 3 horas de retraso y nadie informa nada.\\nAgent: Lamento mucho la situación, Andrés. El retraso se debe a condiciones climáticas en el aeropuerto de destino.\\nClient: Entiendo el clima, pero no dan información ni vouchers de comida.\\nAgent: Tienes razón. Genero tu solicitud de voucher de alimentación y registro tu reclamo de compensación con folio CL-88190.\\nClient: ¿Y cuándo sale finalmente el vuelo?\\nAgent: La nueva hora estimada es 19:30. El reclamo lo evaluará el área correspondiente en 5 días hábiles.\\nClient: Otra vez esperar. En fin, quedo pendiente.</CONV>",
+    "CONVERSATION_PARSED": [
+      {
+        "who": "AI_AGENT",
+        "text": "Hola, estás en el chat de SkyReach Airlines. ✈️ En breve un agente te atenderá."
+      },
+      {
+        "who": "Agent",
+        "text": "👋🏼 Hola, Andrés. Soy Daniela, del equipo de atención. ¿Cómo puedo ayudarte?"
+      },
+      {
+        "who": "Client",
+        "text": "Mi vuelo Bogotá-Medellín lleva 3 horas de retraso y nadie informa nada."
+      },
+      {
+        "who": "Agent",
+        "text": "Lamento mucho la situación, Andrés. El retraso se debe a condiciones climáticas en el aeropuerto de destino."
+      },
+      {
+        "who": "Client",
+        "text": "Entiendo el clima, pero no dan información ni vouchers de comida."
+      },
+      {
+        "who": "Agent",
+        "text": "Tienes razón. Genero tu solicitud de voucher de alimentación y registro tu reclamo de compensación con folio CL-88190."
+      },
+      {
+        "who": "Client",
+        "text": "¿Y cuándo sale finalmente el vuelo?"
+      },
+      {
+        "who": "Agent",
+        "text": "La nueva hora estimada es 19:30. El reclamo lo evaluará el área correspondiente en 5 días hábiles."
+      },
+      {
+        "who": "Client",
+        "text": "Otra vez esperar. En fin, quedo pendiente."
+      }
+    ],
+    "_idx": 4
+  },
+  {
+    "TICKET_ID": "141560019",
+    "COUNTRY": "CO",
+    "DATE": "2026-05-03",
+    "WEEK": "2026-04-27",
+    "TIER": "Tier 1",
+    "LEVEL_1": "Adjustments of the booking",
+    "LEVEL_2": "Want to cancel the booking",
+    "USER_TONE": "Molesto o frustrado",
+    "INTENT": "Cancelar reserva y recuperar dinero",
+    "SUMMARY": "Pasajero quiere cancelar por tarifa no reembolsable; no queda satisfecho con la política.",
+    "RESOLUTION_STATUS": "No Solucionado - Cliente insatisfecho",
+    "FULL_CONVERSATION": "<CONV>AI_AGENT: Hola, estás en el chat de SkyReach Airlines. ✈️ En breve un agente te atenderá.\\nAgent: 👋🏼 Hola, Paula. Soy Julián, del equipo de atención. ¿En qué puedo ayudarte?\\nClient: Necesito cancelar mi vuelo del sábado y que me devuelvan el dinero.\\nAgent: Reviso tu reserva SK-5540, Paula. Veo que fue comprada en tarifa Promo, que es no reembolsable según las condiciones.\\nClient: ¿Cómo que no reembolsable? Nadie me avisó de eso al comprar.\\nAgent: Comprendo tu molestia. La tarifa Promo permite cambio de fecha pagando diferencia, pero no reembolso en efectivo.\\nClient: Eso no me sirve, necesito el dinero, no un cambio.\\nAgent: Lamento no poder ofrecer el reembolso en esta tarifa. Puedo generar un crédito de viaje por el valor pagado.\\nClient: No quiero crédito. Esto es un abuso, no vuelvo a comprar con ustedes.</CONV>",
+    "CONVERSATION_PARSED": [
+      {
+        "who": "AI_AGENT",
+        "text": "Hola, estás en el chat de SkyReach Airlines. ✈️ En breve un agente te atenderá."
+      },
+      {
+        "who": "Agent",
+        "text": "👋🏼 Hola, Paula. Soy Julián, del equipo de atención. ¿En qué puedo ayudarte?"
+      },
+      {
+        "who": "Client",
+        "text": "Necesito cancelar mi vuelo del sábado y que me devuelvan el dinero."
+      },
+      {
+        "who": "Agent",
+        "text": "Reviso tu reserva SK-5540, Paula. Veo que fue comprada en tarifa Promo, que es no reembolsable según las condiciones."
+      },
+      {
+        "who": "Client",
+        "text": "¿Cómo que no reembolsable? Nadie me avisó de eso al comprar."
+      },
+      {
+        "who": "Agent",
+        "text": "Comprendo tu molestia. La tarifa Promo permite cambio de fecha pagando diferencia, pero no reembolso en efectivo."
+      },
+      {
+        "who": "Client",
+        "text": "Eso no me sirve, necesito el dinero, no un cambio."
+      },
+      {
+        "who": "Agent",
+        "text": "Lamento no poder ofrecer el reembolso en esta tarifa. Puedo generar un crédito de viaje por el valor pagado."
+      },
+      {
+        "who": "Client",
+        "text": "No quiero crédito. Esto es un abuso, no vuelvo a comprar con ustedes."
+      }
+    ],
+    "_idx": 5
+  },
+  {
+    "TICKET_ID": "141522277",
+    "COUNTRY": "MX",
+    "DATE": "2026-05-04",
+    "WEEK": "2026-04-27",
+    "TIER": "Tier 3",
+    "LEVEL_1": "Cancellations",
+    "LEVEL_2": "Disagree with charge",
+    "USER_TONE": "Confundido o con dudas",
+    "INTENT": "Entender penalidad por cancelación",
+    "SUMMARY": "Pasajero confundido por penalidad de cancelación; se escala aclaración de cobro.",
+    "RESOLUTION_STATUS": "Pendiente de acción externa",
+    "FULL_CONVERSATION": "<CONV>AI_AGENT: Hola, estás en el chat de SkyReach Airlines. ✈️ En breve un agente te atenderá.\\nAgent: 👋🏼 Hola, Fernanda. Soy Ricardo, del equipo de atención. ¿Cómo te ayudo?\\nClient: Cancelé mi vuelo y me devolvieron menos de lo que pagué. No entiendo por qué.\\nAgent: Con gusto lo reviso, Fernanda. Tu tarifa Flex permite reembolso con una penalidad del 20% por cancelación anticipada.\\nClient: ¿O sea que sí me devuelven pero descontando? No me quedó claro al cancelar.\\nAgent: Correcto. Se reembolsa el 80% del valor. Voy a solicitar el desglose detallado del cobro para que te llegue por correo.\\nClient: Ok, sí me gustaría ver el desglose para entenderlo bien.\\nAgent: Perfecto, dejo la solicitud con folio AC-11207. El desglose llega en 24-48 horas.</CONV>",
+    "CONVERSATION_PARSED": [
+      {
+        "who": "AI_AGENT",
+        "text": "Hola, estás en el chat de SkyReach Airlines. ✈️ En breve un agente te atenderá."
+      },
+      {
+        "who": "Agent",
+        "text": "👋🏼 Hola, Fernanda. Soy Ricardo, del equipo de atención. ¿Cómo te ayudo?"
+      },
+      {
+        "who": "Client",
+        "text": "Cancelé mi vuelo y me devolvieron menos de lo que pagué. No entiendo por qué."
+      },
+      {
+        "who": "Agent",
+        "text": "Con gusto lo reviso, Fernanda. Tu tarifa Flex permite reembolso con una penalidad del 20% por cancelación anticipada."
+      },
+      {
+        "who": "Client",
+        "text": "¿O sea que sí me devuelven pero descontando? No me quedó claro al cancelar."
+      },
+      {
+        "who": "Agent",
+        "text": "Correcto. Se reembolsa el 80% del valor. Voy a solicitar el desglose detallado del cobro para que te llegue por correo."
+      },
+      {
+        "who": "Client",
+        "text": "Ok, sí me gustaría ver el desglose para entenderlo bien."
+      },
+      {
+        "who": "Agent",
+        "text": "Perfecto, dejo la solicitud con folio AC-11207. El desglose llega en 24-48 horas."
+      }
+    ],
+    "_idx": 6
+  },
+  {
+    "TICKET_ID": "141498810",
+    "COUNTRY": "BR",
+    "DATE": "2026-05-04",
+    "WEEK": "2026-04-27",
+    "TIER": "Sin Tier / Otros",
+    "LEVEL_1": "Flight Status",
+    "LEVEL_2": "Flight on schedule",
+    "USER_TONE": "Molesto o frustrado",
+    "INTENT": "Reclamar demora cuando el vuelo está en horario",
+    "SUMMARY": "Pasajero percibe demora aunque el vuelo está dentro del horario previsto; no queda conforme.",
+    "RESOLUTION_STATUS": "No Solucionado - Cliente insatisfecho",
+    "FULL_CONVERSATION": "<CONV>AI_AGENT: Olá, você está no chat de atendimento da SkyReach Airlines. ✈️ Em breve, um agente atenderá você.\\nAgent: 👋🏼 Olá, Bruno. Sou a Marina, da equipe de atendimento. Como posso ajudar?\\nClient: Meu voo ainda não abriu o embarque e já passou do horário que eu esperava.\\nAgent: Verifiquei, Bruno. Seu voo SK-901 está dentro do horário previsto; o embarque abre 40 minutos antes da partida.\\nClient: Mas o painel não mostra o portão ainda, isso me deixa nervoso.\\nAgent: O portão será divulgado em breve no painel. Sua partida segue confirmada para as 15:20.\\nClient: Vocês sempre dizem que está tudo certo e no fim atrasa.\\nAgent: Entendo sua preocupação. Neste momento não há atraso registrado para o seu voo.\\nClient: Vou acreditar, mas se atrasar vou reclamar de novo.</CONV>",
+    "CONVERSATION_PARSED": [
+      {
+        "who": "AI_AGENT",
+        "text": "Olá, você está no chat de atendimento da SkyReach Airlines. ✈️ Em breve, um agente atenderá você."
+      },
+      {
+        "who": "Agent",
+        "text": "👋🏼 Olá, Bruno. Sou a Marina, da equipe de atendimento. Como posso ajudar?"
+      },
+      {
+        "who": "Client",
+        "text": "Meu voo ainda não abriu o embarque e já passou do horário que eu esperava."
+      },
+      {
+        "who": "Agent",
+        "text": "Verifiquei, Bruno. Seu voo SK-901 está dentro do horário previsto; o embarque abre 40 minutos antes da partida."
+      },
+      {
+        "who": "Client",
+        "text": "Mas o painel não mostra o portão ainda, isso me deixa nervoso."
+      },
+      {
+        "who": "Agent",
+        "text": "O portão será divulgado em breve no painel. Sua partida segue confirmada para as 15:20."
+      },
+      {
+        "who": "Client",
+        "text": "Vocês sempre dizem que está tudo certo e no fim atrasa."
+      },
+      {
+        "who": "Agent",
+        "text": "Entendo sua preocupação. Neste momento não há atraso registrado para o seu voo."
+      },
+      {
+        "who": "Client",
+        "text": "Vou acreditar, mas se atrasar vou reclamar de novo."
+      }
+    ],
+    "_idx": 7
+  },
+  {
+    "TICKET_ID": "141470655",
+    "COUNTRY": "PE",
+    "DATE": "2026-05-05",
+    "WEEK": "2026-04-27",
+    "TIER": "New Users - Tier 2",
+    "LEVEL_1": "Disagree with charge",
+    "LEVEL_2": "I was charged twice",
+    "USER_TONE": "Confundido o con dudas",
+    "INTENT": "Reportar cobro duplicado",
+    "SUMMARY": "Pasajero reporta doble cobro de un boleto; se ofrece reverso del cargo duplicado.",
+    "RESOLUTION_STATUS": "Solución Ofrecida - Sin confirmación",
+    "FULL_CONVERSATION": "<CONV>AI_AGENT: Hola, estás en el chat de SkyReach Airlines. ✈️ En breve un agente te atenderá.\\nAgent: 👋🏼 Hola, Carlos. Soy Andrea, del equipo de atención. ¿En qué te ayudo?\\nClient: Me aparecen dos cobros por el mismo boleto Lima-Cusco. ¿Es error?\\nAgent: Déjame revisar, Carlos. Efectivamente veo dos transacciones idénticas por la reserva SK-6620 el mismo día.\\nClient: Sí, no sé por qué. Solo compré una vez.\\nAgent: Fue un doble procesamiento del pago. Genero el reverso del cargo duplicado; se refleja en 3 a 5 días hábiles.\\nClient: Perfecto. ¿Me llega confirmación de eso?\\nAgent: Sí, te enviamos el comprobante del reverso al correo registrado. Folio DP-33101.</CONV>",
+    "CONVERSATION_PARSED": [
+      {
+        "who": "AI_AGENT",
+        "text": "Hola, estás en el chat de SkyReach Airlines. ✈️ En breve un agente te atenderá."
+      },
+      {
+        "who": "Agent",
+        "text": "👋🏼 Hola, Carlos. Soy Andrea, del equipo de atención. ¿En qué te ayudo?"
+      },
+      {
+        "who": "Client",
+        "text": "Me aparecen dos cobros por el mismo boleto Lima-Cusco. ¿Es error?"
+      },
+      {
+        "who": "Agent",
+        "text": "Déjame revisar, Carlos. Efectivamente veo dos transacciones idénticas por la reserva SK-6620 el mismo día."
+      },
+      {
+        "who": "Client",
+        "text": "Sí, no sé por qué. Solo compré una vez."
+      },
+      {
+        "who": "Agent",
+        "text": "Fue un doble procesamiento del pago. Genero el reverso del cargo duplicado; se refleja en 3 a 5 días hábiles."
+      },
+      {
+        "who": "Client",
+        "text": "Perfecto. ¿Me llega confirmación de eso?"
+      },
+      {
+        "who": "Agent",
+        "text": "Sí, te enviamos el comprobante del reverso al correo registrado. Folio DP-33101."
+      }
+    ],
+    "_idx": 8
+  },
+  {
+    "TICKET_ID": "141440021",
+    "COUNTRY": "CO",
+    "DATE": "2026-05-05",
+    "WEEK": "2026-04-27",
+    "TIER": "Tier 2",
+    "LEVEL_1": "Account & App",
+    "LEVEL_2": "I cant complete a booking",
+    "USER_TONE": "Neutral",
+    "INTENT": "Resolver error al comprar en la app",
+    "SUMMARY": "Pasajero no puede completar la compra en la app por error de pago; se escala a soporte técnico.",
+    "RESOLUTION_STATUS": "Pendiente de acción externa",
+    "FULL_CONVERSATION": "<CONV>AI_AGENT: Hola, estás en el chat de SkyReach Airlines. ✈️ En breve un agente te atenderá.\\nAgent: 👋🏼 Hola, Laura. Soy Esteban, del equipo de atención. ¿Cómo puedo ayudarte?\\nClient: La app me da error cada vez que intento pagar mi vuelo.\\nAgent: Reviso, Laura. ¿Podrías indicarme qué mensaje de error aparece al finalizar la compra?\\nClient: Dice 'no fue posible procesar el pago, intente más tarde'.\\nAgent: Gracias. Es un error de la pasarela de pago que estamos revisando. Genero un reporte técnico con folio TK-77120.\\nClient: Ok. ¿Mientras tanto puedo comprar por otro medio?\\nAgent: Sí, puedes completar la reserva desde el sitio web o llamando al call center. El equipo técnico revisará el caso.</CONV>",
+    "CONVERSATION_PARSED": [
+      {
+        "who": "AI_AGENT",
+        "text": "Hola, estás en el chat de SkyReach Airlines. ✈️ En breve un agente te atenderá."
+      },
+      {
+        "who": "Agent",
+        "text": "👋🏼 Hola, Laura. Soy Esteban, del equipo de atención. ¿Cómo puedo ayudarte?"
+      },
+      {
+        "who": "Client",
+        "text": "La app me da error cada vez que intento pagar mi vuelo."
+      },
+      {
+        "who": "Agent",
+        "text": "Reviso, Laura. ¿Podrías indicarme qué mensaje de error aparece al finalizar la compra?"
+      },
+      {
+        "who": "Client",
+        "text": "Dice 'no fue posible procesar el pago, intente más tarde'."
+      },
+      {
+        "who": "Agent",
+        "text": "Gracias. Es un error de la pasarela de pago que estamos revisando. Genero un reporte técnico con folio TK-77120."
+      },
+      {
+        "who": "Client",
+        "text": "Ok. ¿Mientras tanto puedo comprar por otro medio?"
+      },
+      {
+        "who": "Agent",
+        "text": "Sí, puedes completar la reserva desde el sitio web o llamando al call center. El equipo técnico revisará el caso."
+      }
+    ],
+    "_idx": 9
+  },
+  {
+    "TICKET_ID": "141410098",
+    "COUNTRY": "MX",
+    "DATE": "2026-05-06",
+    "WEEK": "2026-04-27",
+    "TIER": "Tier 1",
+    "LEVEL_1": "Baggage",
+    "LEVEL_2": "Damaged, delayed, or lost baggage",
+    "USER_TONE": "Agradecido o satisfecho",
+    "INTENT": "Reportar maleta dañada en la entrega",
+    "SUMMARY": "Pasajero reporta maleta dañada; se abre compensación y queda satisfecho.",
+    "RESOLUTION_STATUS": "Solucionado - Confirmado por el cliente",
+    "FULL_CONVERSATION": "<CONV>AI_AGENT: Hola, estás en el chat de SkyReach Airlines. ✈️ En breve un agente te atenderá.\\nAgent: 👋🏼 Hola, Mónica. Soy Pablo, del equipo de atención. ¿En qué te ayudo?\\nClient: Recogí mi maleta y llegó con una rueda rota y un rasguño grande.\\nAgent: Lamento mucho eso, Mónica. Voy a abrir un reporte de equipaje dañado. ¿Tienes el número de etiqueta que va en tu pase de abordar?\\nClient: Sí, es SK-BAG-40921.\\nAgent: Perfecto. Registro el daño y aplicamos una compensación de $60 USD en crédito de viaje más gestión de reparación.\\nClient: Qué rápido, muchas gracias Pablo, excelente atención 🙌\\nAgent: ¡Con gusto, Mónica! El crédito se refleja en 24 horas y te llega el detalle por correo. ✈️</CONV>",
+    "CONVERSATION_PARSED": [
+      {
+        "who": "AI_AGENT",
+        "text": "Hola, estás en el chat de SkyReach Airlines. ✈️ En breve un agente te atenderá."
+      },
+      {
+        "who": "Agent",
+        "text": "👋🏼 Hola, Mónica. Soy Pablo, del equipo de atención. ¿En qué te ayudo?"
+      },
+      {
+        "who": "Client",
+        "text": "Recogí mi maleta y llegó con una rueda rota y un rasguño grande."
+      },
+      {
+        "who": "Agent",
+        "text": "Lamento mucho eso, Mónica. Voy a abrir un reporte de equipaje dañado. ¿Tienes el número de etiqueta que va en tu pase de abordar?"
+      },
+      {
+        "who": "Client",
+        "text": "Sí, es SK-BAG-40921."
+      },
+      {
+        "who": "Agent",
+        "text": "Perfecto. Registro el daño y aplicamos una compensación de $60 USD en crédito de viaje más gestión de reparación."
+      },
+      {
+        "who": "Client",
+        "text": "Qué rápido, muchas gracias Pablo, excelente atención 🙌"
+      },
+      {
+        "who": "Agent",
+        "text": "¡Con gusto, Mónica! El crédito se refleja en 24 horas y te llega el detalle por correo. ✈️"
+      }
+    ],
+    "_idx": 10
+  },
+  {
+    "TICKET_ID": "141388772",
+    "COUNTRY": "MX",
+    "DATE": "2026-05-06",
+    "WEEK": "2026-04-27",
+    "TIER": "Tier 3",
+    "LEVEL_1": "Flight Status",
+    "LEVEL_2": "Flight delayed",
+    "USER_TONE": "Molesto o frustrado",
+    "INTENT": "Reclamar por demora que causa pérdida de conexión",
+    "SUMMARY": "Demora provoca riesgo de perder conexión internacional; se escala reacomodación.",
+    "RESOLUTION_STATUS": "Pendiente de acción externa",
+    "FULL_CONVERSATION": "<CONV>AI_AGENT: Hola, estás en el chat de SkyReach Airlines. ✈️ En breve un agente te atenderá.\\nAgent: 👋🏼 Hola, Jorge. Soy Karla, del equipo de atención. ¿Cómo puedo ayudarte?\\nClient: Mi vuelo salió tarde y voy a perder mi conexión a Madrid en CDMX.\\nAgent: Entiendo la urgencia, Jorge. Reviso tu itinerario SK-2201. Voy a verificar protección de conexión con el área de operaciones.\\nClient: Por favor, es un vuelo internacional, no puedo perderlo.\\nAgent: Estoy escalando tu caso como prioritario para reacomodación en la siguiente salida a Madrid si pierdes la conexión.\\nClient: ¿Y si alcanzo? ¿Me esperan?\\nAgent: El área de operaciones evaluará mantener la conexión. Dejo folio OP-55410 y te contactarán al aterrizar.</CONV>",
+    "CONVERSATION_PARSED": [
+      {
+        "who": "AI_AGENT",
+        "text": "Hola, estás en el chat de SkyReach Airlines. ✈️ En breve un agente te atenderá."
+      },
+      {
+        "who": "Agent",
+        "text": "👋🏼 Hola, Jorge. Soy Karla, del equipo de atención. ¿Cómo puedo ayudarte?"
+      },
+      {
+        "who": "Client",
+        "text": "Mi vuelo salió tarde y voy a perder mi conexión a Madrid en CDMX."
+      },
+      {
+        "who": "Agent",
+        "text": "Entiendo la urgencia, Jorge. Reviso tu itinerario SK-2201. Voy a verificar protección de conexión con el área de operaciones."
+      },
+      {
+        "who": "Client",
+        "text": "Por favor, es un vuelo internacional, no puedo perderlo."
+      },
+      {
+        "who": "Agent",
+        "text": "Estoy escalando tu caso como prioritario para reacomodación en la siguiente salida a Madrid si pierdes la conexión."
+      },
+      {
+        "who": "Client",
+        "text": "¿Y si alcanzo? ¿Me esperan?"
+      },
+      {
+        "who": "Agent",
+        "text": "El área de operaciones evaluará mantener la conexión. Dejo folio OP-55410 y te contactarán al aterrizar."
+      }
+    ],
+    "_idx": 11
+  },
+  {
+    "TICKET_ID": "141350140",
+    "COUNTRY": "CO",
+    "DATE": "2026-05-07",
+    "WEEK": "2026-04-27",
+    "TIER": "Sin Tier / Otros",
+    "LEVEL_1": "Disagree with charge",
+    "LEVEL_2": "Payment details",
+    "USER_TONE": "Molesto o frustrado",
+    "INTENT": "Aclarar cargo desconocido en tarjeta",
+    "SUMMARY": "Pasajero ve un cargo desconocido de SkyReach; se ofrece investigación del movimiento.",
+    "RESOLUTION_STATUS": "Solución Ofrecida - Sin confirmación",
+    "FULL_CONVERSATION": "<CONV>AI_AGENT: Hola, estás en el chat de SkyReach Airlines. ✈️ En breve un agente te atenderá.\\nAgent: 👋🏼 Hola, Camilo. Soy Natalia, del equipo de atención. ¿En qué puedo ayudarte?\\nClient: Tengo un cargo de SkyReach en mi tarjeta que no reconozco. No compré nada.\\nAgent: Lo reviso de inmediato, Camilo. ¿Me confirmas los últimos 4 dígitos de la tarjeta y el monto del cargo?\\nClient: Termina en 4417 y son $180.000 COP.\\nAgent: Gracias. No encuentro una reserva activa asociada. Genero una investigación de posible cargo no reconocido con folio IN-90233.\\nClient: ¿Y si es un fraude? Necesito que me lo devuelvan ya.\\nAgent: El área de seguridad de pagos investigará y, de confirmarse el cargo indebido, se reversa. Te contactarán en 72 horas.</CONV>",
+    "CONVERSATION_PARSED": [
+      {
+        "who": "AI_AGENT",
+        "text": "Hola, estás en el chat de SkyReach Airlines. ✈️ En breve un agente te atenderá."
+      },
+      {
+        "who": "Agent",
+        "text": "👋🏼 Hola, Camilo. Soy Natalia, del equipo de atención. ¿En qué puedo ayudarte?"
+      },
+      {
+        "who": "Client",
+        "text": "Tengo un cargo de SkyReach en mi tarjeta que no reconozco. No compré nada."
+      },
+      {
+        "who": "Agent",
+        "text": "Lo reviso de inmediato, Camilo. ¿Me confirmas los últimos 4 dígitos de la tarjeta y el monto del cargo?"
+      },
+      {
+        "who": "Client",
+        "text": "Termina en 4417 y son $180.000 COP."
+      },
+      {
+        "who": "Agent",
+        "text": "Gracias. No encuentro una reserva activa asociada. Genero una investigación de posible cargo no reconocido con folio IN-90233."
+      },
+      {
+        "who": "Client",
+        "text": "¿Y si es un fraude? Necesito que me lo devuelvan ya."
+      },
+      {
+        "who": "Agent",
+        "text": "El área de seguridad de pagos investigará y, de confirmarse el cargo indebido, se reversa. Te contactarán en 72 horas."
+      }
+    ],
+    "_idx": 12
+  },
+  {
+    "TICKET_ID": "141322901",
+    "COUNTRY": "CO",
+    "DATE": "2026-05-07",
+    "WEEK": "2026-04-27",
+    "TIER": "New Users - Tier 2",
+    "LEVEL_1": "Baggage",
+    "LEVEL_2": "Missing items from baggage",
+    "USER_TONE": "Molesto o frustrado",
+    "INTENT": "Reportar objetos faltantes en maleta",
+    "SUMMARY": "Pasajero reporta objetos faltantes tras recoger su equipaje; se abre investigación.",
+    "RESOLUTION_STATUS": "Solución Ofrecida - Sin confirmación",
+    "FULL_CONVERSATION": "<CONV>AI_AGENT: Hola, estás en el chat de SkyReach Airlines. ✈️ En breve un agente te atenderá.\\nAgent: 👋🏼 Hola, Diana. Soy Felipe, del equipo de atención. ¿Cómo te ayudo?\\nClient: Abrí mi maleta y faltan cosas: unos audífonos y un perfume que llevaba.\\nAgent: Lamento mucho eso, Diana. Es un caso serio. ¿La maleta llegó con el precinto o cinta de seguridad alterada?\\nClient: La cinta estaba rota y el cierre en otra posición.\\nAgent: Entiendo. Abro un reporte formal de faltantes con folio BG-70455 y lo elevo al área de seguridad aeroportuaria.\\nClient: Necesito que investiguen, eso tiene valor y es indignante.\\nAgent: Totalmente. Queda registrado con prioridad; el área de seguridad te contactará para el proceso de reclamo.</CONV>",
+    "CONVERSATION_PARSED": [
+      {
+        "who": "AI_AGENT",
+        "text": "Hola, estás en el chat de SkyReach Airlines. ✈️ En breve un agente te atenderá."
+      },
+      {
+        "who": "Agent",
+        "text": "👋🏼 Hola, Diana. Soy Felipe, del equipo de atención. ¿Cómo te ayudo?"
+      },
+      {
+        "who": "Client",
+        "text": "Abrí mi maleta y faltan cosas: unos audífonos y un perfume que llevaba."
+      },
+      {
+        "who": "Agent",
+        "text": "Lamento mucho eso, Diana. Es un caso serio. ¿La maleta llegó con el precinto o cinta de seguridad alterada?"
+      },
+      {
+        "who": "Client",
+        "text": "La cinta estaba rota y el cierre en otra posición."
+      },
+      {
+        "who": "Agent",
+        "text": "Entiendo. Abro un reporte formal de faltantes con folio BG-70455 y lo elevo al área de seguridad aeroportuaria."
+      },
+      {
+        "who": "Client",
+        "text": "Necesito que investiguen, eso tiene valor y es indignante."
+      },
+      {
+        "who": "Agent",
+        "text": "Totalmente. Queda registrado con prioridad; el área de seguridad te contactará para el proceso de reclamo."
+      }
+    ],
+    "_idx": 13
+  },
+  {
+    "TICKET_ID": "141300455",
+    "COUNTRY": "MX",
+    "DATE": "2026-05-08",
+    "WEEK": "2026-04-27",
+    "TIER": "Tier 2",
+    "LEVEL_1": "Flight Status",
+    "LEVEL_2": "Flight on schedule",
+    "USER_TONE": "Molesto o frustrado",
+    "INTENT": "Confirmar estado del vuelo ante falta de información",
+    "SUMMARY": "Pasajero ansioso por falta de info en pantallas aunque el vuelo va en horario; se escala a aeropuerto.",
+    "RESOLUTION_STATUS": "Pendiente de acción externa",
+    "FULL_CONVERSATION": "<CONV>AI_AGENT: Hola, estás en el chat de SkyReach Airlines. ✈️ En breve un agente te atenderá.\\nAgent: 👋🏼 Hola, Alejandro. Soy Gabriela, del equipo de atención. ¿En qué puedo ayudarte?\\nClient: Estoy en la sala y no aparece mi vuelo en ninguna pantalla. ¿Se canceló?\\nAgent: Reviso ahora, Alejandro. Tu vuelo SK-1180 figura en horario, salida 22:10, sin cancelación.\\nClient: Pero no sale en las pantallas del aeropuerto, eso me tiene nervioso.\\nAgent: Voy a reportar la falta de actualización en las pantallas del aeropuerto al área correspondiente. Folio AP-40118.\\nClient: Ok, pero confírmame que sí voy a viajar hoy.\\nAgent: Tu vuelo está confirmado en sistema. La visualización en pantallas la corregirá el equipo del aeropuerto.</CONV>",
+    "CONVERSATION_PARSED": [
+      {
+        "who": "AI_AGENT",
+        "text": "Hola, estás en el chat de SkyReach Airlines. ✈️ En breve un agente te atenderá."
+      },
+      {
+        "who": "Agent",
+        "text": "👋🏼 Hola, Alejandro. Soy Gabriela, del equipo de atención. ¿En qué puedo ayudarte?"
+      },
+      {
+        "who": "Client",
+        "text": "Estoy en la sala y no aparece mi vuelo en ninguna pantalla. ¿Se canceló?"
+      },
+      {
+        "who": "Agent",
+        "text": "Reviso ahora, Alejandro. Tu vuelo SK-1180 figura en horario, salida 22:10, sin cancelación."
+      },
+      {
+        "who": "Client",
+        "text": "Pero no sale en las pantallas del aeropuerto, eso me tiene nervioso."
+      },
+      {
+        "who": "Agent",
+        "text": "Voy a reportar la falta de actualización en las pantallas del aeropuerto al área correspondiente. Folio AP-40118."
+      },
+      {
+        "who": "Client",
+        "text": "Ok, pero confírmame que sí voy a viajar hoy."
+      },
+      {
+        "who": "Agent",
+        "text": "Tu vuelo está confirmado en sistema. La visualización en pantallas la corregirá el equipo del aeropuerto."
+      }
+    ],
+    "_idx": 14
+  },
+  {
+    "TICKET_ID": "141288120",
+    "COUNTRY": "CO",
+    "DATE": "2026-05-08",
+    "WEEK": "2026-04-27",
+    "TIER": "Tier 1",
+    "LEVEL_1": "Cancellations",
+    "LEVEL_2": "Disagree with charge",
+    "USER_TONE": "Molesto o frustrado",
+    "INTENT": "Disputar cobro tras cancelación de la aerolínea",
+    "SUMMARY": "La aerolínea canceló el vuelo pero el pasajero ve cargo activo; se escala reembolso total.",
+    "RESOLUTION_STATUS": "Pendiente de acción externa",
+    "FULL_CONVERSATION": "<CONV>AI_AGENT: Hola, estás en el chat de SkyReach Airlines. ✈️ En breve un agente te atenderá.\\nAgent: 👋🏼 Hola, Sebastián. Soy Verónica, del equipo de atención. ¿Cómo te ayudo?\\nClient: USTEDES cancelaron mi vuelo y aún así me aparece el cobro completo. Quiero todo mi dinero.\\nAgent: Tienes toda la razón, Sebastián. Al ser una cancelación de la aerolínea, corresponde reembolso total sin penalidad.\\nClient: Eso espero, porque ya perdí el viaje y el dinero.\\nAgent: Genero la solicitud de reembolso íntegro con folio RF-61240 y la marco como cancelación por parte de SkyReach.\\nClient: ¿Cuánto se demora? No quiero esperar semanas.\\nAgent: El reembolso por cancelación de la aerolínea se procesa en 5 a 10 días hábiles. Te llegará confirmación por correo.</CONV>",
+    "CONVERSATION_PARSED": [
+      {
+        "who": "AI_AGENT",
+        "text": "Hola, estás en el chat de SkyReach Airlines. ✈️ En breve un agente te atenderá."
+      },
+      {
+        "who": "Agent",
+        "text": "👋🏼 Hola, Sebastián. Soy Verónica, del equipo de atención. ¿Cómo te ayudo?"
+      },
+      {
+        "who": "Client",
+        "text": "USTEDES cancelaron mi vuelo y aún así me aparece el cobro completo. Quiero todo mi dinero."
+      },
+      {
+        "who": "Agent",
+        "text": "Tienes toda la razón, Sebastián. Al ser una cancelación de la aerolínea, corresponde reembolso total sin penalidad."
+      },
+      {
+        "who": "Client",
+        "text": "Eso espero, porque ya perdí el viaje y el dinero."
+      },
+      {
+        "who": "Agent",
+        "text": "Genero la solicitud de reembolso íntegro con folio RF-61240 y la marco como cancelación por parte de SkyReach."
+      },
+      {
+        "who": "Client",
+        "text": "¿Cuánto se demora? No quiero esperar semanas."
+      },
+      {
+        "who": "Agent",
+        "text": "El reembolso por cancelación de la aerolínea se procesa en 5 a 10 días hábiles. Te llegará confirmación por correo."
+      }
+    ],
+    "_idx": 15
+  },
+  {
+    "TICKET_ID": "141255630",
+    "COUNTRY": "AR",
+    "DATE": "2026-05-09",
+    "WEEK": "2026-04-27",
+    "TIER": "Tier 3",
+    "LEVEL_1": "Adjustments of the booking",
+    "LEVEL_2": "Want to cancel the booking",
+    "USER_TONE": "Molesto o frustrado",
+    "INTENT": "Cancelar por emergencia y pedir excepción",
+    "SUMMARY": "Pasajero pide cancelar por emergencia médica; no acepta la solución de crédito ofrecida.",
+    "RESOLUTION_STATUS": "No Solucionado - Cliente insatisfecho",
+    "FULL_CONVERSATION": "<CONV>AI_AGENT: Hola, estás en el chat de SkyReach Airlines. ✈️ En breve un agente te atenderá.\\nAgent: 👋🏼 Hola, Florencia. Soy Matías, del equipo de atención. ¿En qué puedo ayudarte?\\nClient: Tengo una emergencia y no puedo viajar mañana. Necesito cancelar y que me devuelvan.\\nAgent: Lamento la situación, Florencia. Reviso tu reserva SK-8890. Es tarifa Promo, no reembolsable, pero podemos evaluar excepción con soporte.\\nClient: Es una emergencia médica, ¿no hay forma de que me devuelvan el dinero?\\nAgent: Con comprobante médico, el área de excepciones puede evaluar el caso. Mientras tanto puedo ofrecer un crédito de viaje inmediato.\\nClient: No quiero crédito, quiero el reembolso, no sé si podré viajar pronto.\\nAgent: Comprendo. Sin el aval del área de excepciones no puedo garantizar el reembolso en efectivo hoy.\\nClient: Entonces no me están resolviendo nada. Es muy frustrante.</CONV>",
+    "CONVERSATION_PARSED": [
+      {
+        "who": "AI_AGENT",
+        "text": "Hola, estás en el chat de SkyReach Airlines. ✈️ En breve un agente te atenderá."
+      },
+      {
+        "who": "Agent",
+        "text": "👋🏼 Hola, Florencia. Soy Matías, del equipo de atención. ¿En qué puedo ayudarte?"
+      },
+      {
+        "who": "Client",
+        "text": "Tengo una emergencia y no puedo viajar mañana. Necesito cancelar y que me devuelvan."
+      },
+      {
+        "who": "Agent",
+        "text": "Lamento la situación, Florencia. Reviso tu reserva SK-8890. Es tarifa Promo, no reembolsable, pero podemos evaluar excepción con soporte."
+      },
+      {
+        "who": "Client",
+        "text": "Es una emergencia médica, ¿no hay forma de que me devuelvan el dinero?"
+      },
+      {
+        "who": "Agent",
+        "text": "Con comprobante médico, el área de excepciones puede evaluar el caso. Mientras tanto puedo ofrecer un crédito de viaje inmediato."
+      },
+      {
+        "who": "Client",
+        "text": "No quiero crédito, quiero el reembolso, no sé si podré viajar pronto."
+      },
+      {
+        "who": "Agent",
+        "text": "Comprendo. Sin el aval del área de excepciones no puedo garantizar el reembolso en efectivo hoy."
+      },
+      {
+        "who": "Client",
+        "text": "Entonces no me están resolviendo nada. Es muy frustrante."
+      }
+    ],
+    "_idx": 16
+  },
+  {
+    "TICKET_ID": "141230884",
+    "COUNTRY": "AR",
+    "DATE": "2026-05-09",
+    "WEEK": "2026-04-27",
+    "TIER": "Sin Tier / Otros",
+    "LEVEL_1": "Account & App",
+    "LEVEL_2": "I cant complete a booking",
+    "USER_TONE": "Confundido o con dudas",
+    "INTENT": "Resolver rechazo de tarjeta al reservar",
+    "SUMMARY": "Pasajero confundido porque su tarjeta es rechazada al reservar; se ofrecen alternativas.",
+    "RESOLUTION_STATUS": "Solución Ofrecida - Sin confirmación",
+    "FULL_CONVERSATION": "<CONV>AI_AGENT: Hola, estás en el chat de SkyReach Airlines. ✈️ En breve un agente te atenderá.\\nAgent: 👋🏼 Hola, Nicolás. Soy Agustina, del equipo de atención. ¿Cómo puedo ayudarte?\\nClient: No entiendo por qué me rechaza la tarjeta al reservar, tengo fondos.\\nAgent: Reviso, Nicolás. A veces el banco rechaza pagos internacionales por seguridad. ¿La tarjeta tiene habilitadas compras en el exterior?\\nClient: No lo sé, nunca tuve ese problema antes.\\nAgent: Te sugiero habilitar compras internacionales con tu banco, o usar otro medio como transferencia o PayPal en el checkout.\\nClient: Ah, puede ser eso. Intento con otra tarjeta entonces.\\nAgent: Perfecto. Si el problema persiste, escríbenos y lo escalamos al equipo de pagos. Folio PG-22088.</CONV>",
+    "CONVERSATION_PARSED": [
+      {
+        "who": "AI_AGENT",
+        "text": "Hola, estás en el chat de SkyReach Airlines. ✈️ En breve un agente te atenderá."
+      },
+      {
+        "who": "Agent",
+        "text": "👋🏼 Hola, Nicolás. Soy Agustina, del equipo de atención. ¿Cómo puedo ayudarte?"
+      },
+      {
+        "who": "Client",
+        "text": "No entiendo por qué me rechaza la tarjeta al reservar, tengo fondos."
+      },
+      {
+        "who": "Agent",
+        "text": "Reviso, Nicolás. A veces el banco rechaza pagos internacionales por seguridad. ¿La tarjeta tiene habilitadas compras en el exterior?"
+      },
+      {
+        "who": "Client",
+        "text": "No lo sé, nunca tuve ese problema antes."
+      },
+      {
+        "who": "Agent",
+        "text": "Te sugiero habilitar compras internacionales con tu banco, o usar otro medio como transferencia o PayPal en el checkout."
+      },
+      {
+        "who": "Client",
+        "text": "Ah, puede ser eso. Intento con otra tarjeta entonces."
+      },
+      {
+        "who": "Agent",
+        "text": "Perfecto. Si el problema persiste, escríbenos y lo escalamos al equipo de pagos. Folio PG-22088."
+      }
+    ],
+    "_idx": 17
+  }
+]
